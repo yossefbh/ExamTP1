@@ -1,4 +1,6 @@
 1- Conception et implementation de nouvelles fonctionnalites selon les specifiques definies
 2- Correction de bugs et optimisation du code pour améliorer les performances.
-3- Réalisation de tests unitaires et mise à jour de la documentation technique.
+3- realisation de tests unitaires et mise a jour de la documentation technique.
+4- participation aux reunions techniques et aux revus de code avec l'equipe
+5-  integration et deploiement de l'application dans l'environnement de test ou de production
 
